@@ -18,3 +18,5 @@ Private Leaderboard：0.8748569／第26名
 
 本包提供已驗證的下游快取重現流程；
 完整上游訓練的需求與限制詳見包內 README.md。
+
+GitHub 自動產生的 Source code (zip／tar.gz) 僅包含專案說明，完整程式碼與重現檔案請使用上述附件。
