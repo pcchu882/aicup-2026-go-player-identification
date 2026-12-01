@@ -1,6 +1,6 @@
 # TEAM_11954 — AI CUP 2026 圍棋玩家辨識
 
-Public Leaderboard：0.8785359／第18名
+Public Leaderboard：0.8785359／第18名  
 Private Leaderboard：0.8748569／第26名
 
 ## 程式碼與重現檔案下載
